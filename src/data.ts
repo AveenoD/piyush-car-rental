@@ -5,6 +5,7 @@ export const SITE = {
   phone: "8080213127",
   phoneIntl: "918080213127",
   email: "piyushcarrentalnashik@gmail.com",
+  instagram: "https://www.instagram.com/piyush_carrentals_nashik?igsh=bTV0dTgzbXA5OXo5",
   address: "Nashik, Maharashtra 422001",
   waBase: "https://wa.me/918080213127",
 };
@@ -21,26 +22,55 @@ export type Vehicle = {
   seats: string;
   ac: string;
   fuel: string;
-  category: string[]; // suv, mpv, sedan, traveller, premium, wedding
+  category: string[]; // sedan, premium, suv, mpv, wedding
+};
+
+const car = (file: string) => `/static/images/cars/${file}`;
+
+export const IMG = {
+  ertiga: car("ertiga.png"),
+  xl6: car("xl6.png"),
+  dzire: car("swift-dzire.png"),
+  baleno: car("baleno.png"),
+  aura: car("aura.png"),
+  amaze: car("honda-amaze.png"),
+  creta: car("creta.png"),
+  sonet: car("kia-sonet.png"),
+  seltos: car("kia-seltos.png"),
+  premiumInnova: car("kia-carens.png"),
+  tharRoxx: car("thar-roxx.png"),
+  thar: car("thar.png"),
+  scorpioN: car("scorpio-n.png"),
+  crysta: car("innova-crysta.png"),
+  jaguar: car("jaguar.png"),
+  mercedes: car("mercedes.png"),
 };
 
 export const VEHICLES: Vehicle[] = [
-  { slug: "innova-crysta", name: "Innova Crysta", image: "/static/images/innova-crysta.png", seats: "7 Seater", ac: "AC", fuel: "Diesel", category: ["mpv", "premium", "wedding"] },
-  { slug: "ertiga", name: "Ertiga", image: "/static/images/ertiga.png", seats: "7 Seater", ac: "AC", fuel: "Petrol", category: ["mpv", "wedding"] },
-  { slug: "maruti-dzire", name: "Maruti Dzire", image: "/static/images/dzire.png", seats: "4 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "wedding"] },
-  { slug: "toyota-fortuner", name: "Toyota Fortuner", image: "/static/images/fortuner.png", seats: "7 Seater", ac: "AC", fuel: "Diesel", category: ["suv", "premium", "wedding"] },
-  { slug: "innova-hycross", name: "Toyota Innova Hycross", image: "/static/images/innova-hycross.png", seats: "7 Seater", ac: "AC", fuel: "Petrol", category: ["mpv", "premium"] },
-  { slug: "honda-amaze", name: "Honda Amaze", image: "/static/images/dzire.png", seats: "4 Seater", ac: "AC", fuel: "Petrol", category: ["sedan"] },
-  { slug: "tempo-traveller", name: "Tempo Traveller", image: "/static/images/ertiga.png", seats: "12 Seater", ac: "AC", fuel: "Diesel", category: ["traveller"] },
-  { slug: "mercedes-e-class", name: "Mercedes-Benz E-Class", image: "/static/images/fortuner.png", seats: "4 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "sedan", "wedding"] },
+  // —— Sedan cars ——
+  { slug: "ertiga", name: "Maruti Ertiga", image: IMG.ertiga, seats: "6 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "mpv", "wedding"] },
+  { slug: "xl6", name: "Maruti XL6", image: IMG.xl6, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "mpv"] },
+  { slug: "swift-dzire", name: "Maruti Swift Dzire", image: IMG.dzire, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "wedding"] },
+  { slug: "baleno", name: "Maruti Baleno", image: IMG.baleno, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan"] },
+  { slug: "aura", name: "Hyundai Aura", image: IMG.aura, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan"] },
+  { slug: "honda-amaze", name: "Honda Amaze", image: IMG.amaze, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "wedding"] },
+  { slug: "creta", name: "Hyundai Creta", image: IMG.creta, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["sedan", "suv"] },
+  { slug: "kia-sonet", name: "Kia Sonet", image: IMG.sonet, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "suv"] },
+  { slug: "kia-seltos", name: "Kia Seltos", image: IMG.seltos, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["sedan", "suv"] },
+
+  // —— Premium cars ——
+  { slug: "premium-innova", name: "Premium Innova", image: IMG.premiumInnova, seats: "8 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "mpv", "wedding"] },
+  { slug: "thar-roxx", name: "Mahindra Thar ROXX", image: IMG.tharRoxx, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "suv"] },
+  { slug: "thar", name: "Mahindra Thar", image: IMG.thar, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "suv", "wedding"] },
+  { slug: "scorpio-n", name: "Mahindra Scorpio N", image: IMG.scorpioN, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "suv", "wedding"] },
+  { slug: "innova-crysta", name: "Toyota Innova Crysta", image: IMG.crysta, seats: "7 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "mpv", "wedding"] },
+  { slug: "jaguar", name: "Jaguar", image: IMG.jaguar, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "sedan", "wedding"] },
+  { slug: "mercedes", name: "Mercedes-Benz", image: IMG.mercedes, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "sedan", "wedding"] },
 ];
 
 export const FILTERS = [
   { id: "all", label: "All Vehicles" },
-  { id: "suv", label: "SUV" },
-  { id: "mpv", label: "MPV" },
-  { id: "sedan", label: "Sedan" },
-  { id: "traveller", label: "Traveller" },
-  { id: "premium", label: "Premium" },
+  { id: "sedan", label: "Sedan Cars" },
+  { id: "premium", label: "Premium Cars" },
   { id: "wedding", label: "Wedding Cars" },
 ];

@@ -53,15 +53,34 @@
   }
 
   // ---- Scroll reveal ----
+  function markRevealIn(el) {
+    el.classList.add('in');
+  }
+
+  function revealInView() {
+    document.querySelectorAll('.reveal:not(.in)').forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
+        markRevealIn(el);
+      }
+    });
+  }
+
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (e.isIntersecting) {
+          markRevealIn(e.target);
+          io.unobserve(e.target);
+        }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
     document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    revealInView();
+    window.addEventListener('load', revealInView);
+    window.addEventListener('scroll', revealInView, { passive: true });
   } else {
-    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+    document.querySelectorAll('.reveal').forEach(markRevealIn);
   }
 
   // ---- Contact form -> WhatsApp ----

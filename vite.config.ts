@@ -10,5 +10,10 @@ export default defineConfig({
       adapter,
       entry: 'src/index.tsx'
     })
-  ]
+  ],
+  server: {
+    host: true,
+    port: 5173,
+    strictPort: true,
+  },
 })

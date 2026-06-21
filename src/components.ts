@@ -1,4 +1,4 @@
-import { SITE, wa, WA_DEFAULT, Vehicle } from './data';
+import { SITE, wa, WA_DEFAULT, Vehicle, IMG } from './data';
 import { icons } from './icons';
 
 const navItems = [
@@ -21,7 +21,7 @@ export function navbar(active: string): string {
   <header class="nav">
     <div class="container nav__inner">
       <a href="/" class="nav__logo" aria-label="${SITE.name} home">
-        <img src="/static/images/logo.png" alt="${SITE.name} logo" width="160" height="46" />
+        <img src="/static/images/logo.png" alt="${SITE.name} logo" width="200" height="68" />
       </a>
       <nav class="nav__links" aria-label="Primary">${links}</nav>
       <div class="nav__right">
@@ -71,7 +71,7 @@ export function ctaBanner(): string {
           <a href="${msg}" target="_blank" rel="noopener" class="btn btn--light">${icons.whatsapp} Chat on WhatsApp · ${SITE.phone}</a>
         </div>
         <div class="cta-banner__car">
-          <img src="/static/images/innova-crysta.png" alt="Toyota Innova Crysta" loading="lazy" />
+          <img src="${IMG.crysta}" alt="Toyota Innova Crysta" loading="lazy" />
         </div>
       </div>
     </div>
@@ -88,8 +88,7 @@ export function footer(): string {
           <p class="footer__about">Your trusted travel partner for comfortable, safe and reliable journeys in Nashik and beyond.</p>
           <div class="footer__social">
             <a href="${WA_DEFAULT}" target="_blank" rel="noopener" aria-label="WhatsApp">${icons.whatsapp}</a>
-            <a href="#" aria-label="Facebook">${icons.facebook}</a>
-            <a href="#" aria-label="Instagram">${icons.instagram}</a>
+            <a href="${SITE.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icons.instagram}</a>
           </div>
         </div>
         <div class="footer__col">
@@ -111,6 +110,7 @@ export function footer(): string {
             <li><a href="/services">Wedding Cars</a></li>
             <li><a href="/services">Corporate Travel</a></li>
             <li><a href="/services">Monthly Rental</a></li>
+            <li><a href="/services">Self Drive</a></li>
           </ul>
         </div>
         <div class="footer__col">
@@ -127,11 +127,7 @@ export function footer(): string {
         </div>
       </div>
       <div class="footer__bottom">
-        <span>© 2024 ${SITE.name}. All rights reserved.</span>
-        <div>
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms &amp; Conditions</a>
-        </div>
+        <span>© 2026 ${SITE.name}. All rights reserved.</span>
       </div>
     </div>
   </footer>`;
@@ -162,7 +158,7 @@ export function layout(opts: {
   <meta property="og:type" content="website" />
   <meta property="og:title" content="${opts.title}" />
   <meta property="og:description" content="${opts.description}" />
-  <meta property="og:image" content="/static/images/hero-showcase.jpg" />
+  <meta property="og:image" content="/static/images/hero-fleet.png" />
   <meta property="og:url" content="${url}" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="/static/images/logo.png" />
