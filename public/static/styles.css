@@ -438,6 +438,8 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; line-height: 1.12; letter-spacing:
   background: #fff;
   color: var(--text);
   transition: all 0.2s ease;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 .filter-pill svg { width: 16px; height: 16px; }
 .filter-pill:hover { border-color: var(--text); }
@@ -931,6 +933,20 @@ h1, h2, h3, h4 { margin: 0; font-weight: 700; line-height: 1.12; letter-spacing:
   .map-card { grid-template-columns: 1fr; }
   .map-embed { min-height: 260px; }
   .car-card__actions { grid-template-columns: 1fr; }
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-bottom: 28px;
+  }
+  .filters::-webkit-scrollbar { display: none; }
   .filter-pill { font-size: 0.84rem; padding: 10px 14px; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
   .footer__bottom { text-align: center; }

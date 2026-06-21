@@ -37,6 +37,7 @@ export const IMG = {
   creta: car("creta.png"),
   sonet: car("kia-sonet.png"),
   seltos: car("kia-seltos.png"),
+  carens: car("kia-carens.png"),
   premiumInnova: car("kia-carens.png"),
   tharRoxx: car("thar-roxx.png"),
   thar: car("thar.png"),
@@ -48,15 +49,16 @@ export const IMG = {
 
 export const VEHICLES: Vehicle[] = [
   // —— Sedan cars ——
-  { slug: "ertiga", name: "Maruti Ertiga", image: IMG.ertiga, seats: "6 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "mpv", "wedding"] },
-  { slug: "xl6", name: "Maruti XL6", image: IMG.xl6, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "mpv"] },
-  { slug: "swift-dzire", name: "Maruti Swift Dzire", image: IMG.dzire, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "wedding"] },
-  { slug: "baleno", name: "Maruti Baleno", image: IMG.baleno, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan"] },
-  { slug: "aura", name: "Hyundai Aura", image: IMG.aura, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan"] },
-  { slug: "honda-amaze", name: "Honda Amaze", image: IMG.amaze, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "wedding"] },
-  { slug: "creta", name: "Hyundai Creta", image: IMG.creta, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["sedan", "suv"] },
-  { slug: "kia-sonet", name: "Kia Sonet", image: IMG.sonet, seats: "5 Seater", ac: "AC", fuel: "Petrol", category: ["sedan", "suv"] },
-  { slug: "kia-seltos", name: "Kia Seltos", image: IMG.seltos, seats: "5 Seater", ac: "AC", fuel: "Diesel", category: ["sedan", "suv"] },
+  { slug: "ertiga", name: "Maruti Ertiga", image: IMG.ertiga, seats: "6 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "mpv", "wedding"] },
+  { slug: "xl6", name: "Maruti XL6", image: IMG.xl6, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "mpv"] },
+  { slug: "swift-dzire", name: "Maruti Swift Dzire", image: IMG.dzire, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "wedding"] },
+  { slug: "baleno", name: "Maruti Baleno", image: IMG.baleno, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan"] },
+  { slug: "aura", name: "Hyundai Aura", image: IMG.aura, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan"] },
+  { slug: "honda-amaze", name: "Honda Amaze", image: IMG.amaze, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "wedding"] },
+  { slug: "creta", name: "Hyundai Creta", image: IMG.creta, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "suv"] },
+  { slug: "kia-sonet", name: "Kia Sonet", image: IMG.sonet, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "suv"] },
+  { slug: "kia-seltos", name: "Kia Seltos", image: IMG.seltos, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "suv"] },
+  { slug: "kia-carens", name: "Kia Carens", image: IMG.carens, seats: "5 Seater", ac: "AC", fuel: "CNG + Petrol", category: ["sedan", "mpv"] },
 
   // —— Premium cars ——
   { slug: "premium-innova", name: "Premium Innova", image: IMG.premiumInnova, seats: "8 Seater", ac: "AC", fuel: "Diesel", category: ["premium", "mpv", "wedding"] },
